@@ -2,8 +2,6 @@
 
 # My Scratch List
 
-### [myscratchlist.vercel.app](https://myscratchlist.vercel.app)
-
 **Next-gen scratch posters.** Create top lists of anything, generate covers with AI, scratch off items like lottery tickets and share your progress with friends.
 
 ![Main Page](screenshots/005402.png)
@@ -121,7 +119,3 @@ Open `http://localhost:3000` and go.
 ## Deploy
 
 Ready to deploy on **Vercel**. Add ENV variables in project settings and deploy.
-
----
-
-*by [WinterWeb](https://winterweb.ru)*
